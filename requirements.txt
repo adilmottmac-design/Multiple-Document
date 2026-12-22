@@ -1,0 +1,8 @@
+streamlit>=1.50,<2
+sentence-transformers>=5,<7
+faiss-cpu>=1.12,<2
+numpy>=2,<3
+groq>=0.33,<2
+pypdf[crypto]>=6,<7
+python-docx>=1.2,<2
+gdown>=6,<7
